@@ -1,0 +1,14 @@
+<div class="wrapper">
+
+  <!-- Main Header -->
+  <app-navbar *ngIf="!isLoginRoute()" [userCon]="userConnected"></app-navbar>
+
+  <!-- Sidebar -->
+  <app-sidebar *ngIf="!isLoginRoute()" [userCon]="userConnected"></app-sidebar>
+
+  <router-outlet></router-outlet>
+
+  <!-- Footer -->
+  <app-footer *ngIf="!isLoginRoute()"></app-footer>
+
+</div>

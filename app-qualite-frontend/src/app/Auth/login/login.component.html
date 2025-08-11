@@ -1,0 +1,42 @@
+
+<div class="wrapper">
+  <div class="form-body">
+    <form class="col-form" [formGroup]="myFormUser" (ngSubmit)="onAuthentification()">
+      <div class="col-logo"><a routerLink="/Login"><img alt="" src="assets/img/logos/RB-LOGO-Auth.png" width="180"></a></div>
+      <header class="text-center">QualiControl</header>
+      <fieldset>
+        <section>
+          <div class="form-group has-feedback">
+
+            <label for="username" class="form-label">Nom d'utilisateur</label>
+            <input type="text" class="form-control" formControlName="username"
+                   id="username" required placeholder="Username">
+            <span class="fa fa-user form-control-feedback" aria-hidden="true"></span> </div>
+        </section>
+        <section>
+          <div class="form-group has-feedback">
+            <label for="password" class="form-label">Mot de passe</label>
+
+              <input type="password" class="form-control" formControlName="password"
+                     class="form-control" id="password" placeholder="Password" required>
+              <span class="fa fa-key form-control-feedback" aria-hidden="true"></span>
+
+            </div>
+        </section>
+        <section>
+          <div class="row">
+            <div class="col-md-6 checkbox"> <a href="forgot-password.html" class="modal-opener">Mot de passe oublié?</a> </div>
+            <div class="col-md-6 text-right">
+              <label class="checkbox">
+                <input name="remember" checked="" type="checkbox">
+                <i></i>Rester connecté</label>
+            </div>
+          </div>
+        </section>
+      </fieldset>
+      <footer class="text-right">
+        <button type="submit" class="btn btn-info pull-right">Se Connecter</button>
+       </footer>
+    </form>
+  </div>
+</div>

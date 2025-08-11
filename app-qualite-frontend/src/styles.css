@@ -1,0 +1,58 @@
+/* You can add global styles to this file, and also import other style files */
+@import "@ng-select/ng-select/themes/default.theme.css";
+
+html, body { height: 100%; }
+body { margin: 0; font-family: Roboto, "Helvetica Neue", sans-serif; }
+
+.btn-tri-transparent {
+  background: transparent !important;
+  border: none !important;
+  padding: 0; /* Optionnel : supprime l'espace interne */
+}
+
+.btn-tri-transparent i.fa {
+  color: #2167af;
+}
+.chart-box {
+
+  min-height: 550px;
+  max-height: 1900px;   /* ne jamais descendre en dessous */
+  width: 100%;            /* pleine largeur */
+  position: relative;     /* pour les composants enfants comme canvas */
+}
+.pagination-wrapper {
+  display: flex;
+  justify-content: center;
+  margin: 1rem 0;
+}
+
+/* styles.css */
+.custom-dialog-white .mat-dialog-container {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border-radius: 10px;
+  padding: 24px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.custom-dialog-white .mat-dialog-title {
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.custom-dialog-white .mat-dialog-content {
+  font-size: 16px;
+  margin: 16px 0;
+}
+
+.custom-dialog-white .mat-dialog-actions {
+  justify-content: flex-end;
+}
+
+.custom-dialog-white button {
+  font-weight: bold;
+}

@@ -1,0 +1,22 @@
+/* Supprime les layouts de sidebar */
+body.login-page .sidebar-left-big-icons,
+body.login-page .sidebar,
+body.login-page .content-body,
+body.login-page .inner-wrapper {
+  display: none !important;
+}
+
+/* Pleine largeur pour login */
+body.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: #f1f1f1;
+}
+
+body.login-page app-login {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
